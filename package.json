@@ -1,0 +1,15 @@
+﻿{
+  "name": "pivo-stress-test",
+  "version": "1.0.0",
+  "description": "Stress test for PivoCloud platform limits",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "stress": "node stress-test.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.2",
+    "ws": "^8.14.2"
+  }
+}
